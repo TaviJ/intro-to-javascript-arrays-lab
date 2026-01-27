@@ -268,3 +268,5 @@ for (let subArray of totalArrays) {
 }
 
 console.log('Exercise 15 result:\n', total);
+
+console.log('hey there')
